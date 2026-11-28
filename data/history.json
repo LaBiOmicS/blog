@@ -55,7 +55,9 @@
     "10.1126/science.aee7240",
     "10.1371/journal.pcbi.1014995",
     "10.1371/journal.pcbi.1014965",
-    "10.1093/ismejo/wrag294"
+    "10.1093/ismejo/wrag294",
+    "10.1038/s41592-026-03387-1",
+    "10.1038/s41467-026-78959-y"
   ],
   "articles": [
     {
@@ -393,6 +395,18 @@
       "title": "Community-level bisphenol A biotransformation in an activated sludge microcosm",
       "post_file": "2026-11-27-modelagem-metabolica-e-omicas-integradas-revelam-a-dinamica.md",
       "published_at": "2026-11-27"
+    },
+    {
+      "doi": "10.1038/s41592-026-03387-1",
+      "title": "Mechanism-grounded RNA velocity: from kinetic models to deep learning and foundation models",
+      "post_file": "2026-11-28-desvendando-a-dinamica-celular-com-velocidade-de-rna-uma-per.md",
+      "published_at": "2026-11-28"
+    },
+    {
+      "doi": "10.1038/s41467-026-78959-y",
+      "title": "Expanding antimicrobial chemical space by engineering drug safety",
+      "post_file": "2026-11-28-engenharia-de-seguranca-antimicrobiana-desvendando-o-espaco.md",
+      "published_at": "2026-11-28"
     }
   ]
 }
