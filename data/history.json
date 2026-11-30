@@ -57,7 +57,17 @@
     "10.1371/journal.pcbi.1014965",
     "10.1093/ismejo/wrag294",
     "10.1038/s41592-026-03387-1",
-    "10.1038/s41467-026-78959-y"
+    "10.1038/s41467-026-78959-y",
+    "10.1093/bioinformatics/btag882",
+    "10.1093/bioinformatics/btag886",
+    "10.1093/bioinformatics/btag874",
+    "10.1093/bioinformatics/btag892",
+    "10.1093/bioinformatics/btag891",
+    "10.1093/bioinformatics/btag869",
+    "10.1093/bioinformatics/btag875",
+    "10.1093/bioinformatics/btag830",
+    "10.1093/bioinformatics/btag838",
+    "10.1093/bioinformatics/btag828"
   ],
   "articles": [
     {
@@ -407,6 +417,66 @@
       "title": "Expanding antimicrobial chemical space by engineering drug safety",
       "post_file": "2026-11-28-engenharia-de-seguranca-antimicrobiana-desvendando-o-espaco.md",
       "published_at": "2026-11-28"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag882",
+      "title": "R²DI: A Representation-independent Architecture for Predictive Ecological Transition Modelling in Microbiomes",
+      "post_file": "2026-11-30-r2di-uma-arquitetura-computacional-preditiva-e-independente.md",
+      "published_at": "2026-11-30"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag886",
+      "title": "OvFilter: Unique k-mer guided overlap verification for long-read assembly in repetitive genomic regions",
+      "post_file": "2026-11-30-ovfilter-aprimorando-a-contiguidade-genomica-em-regioes-repe.md",
+      "published_at": "2026-11-30"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag874",
+      "title": "PhyMapNet: A Phylogeny-Guided Bayesian Framework for Reliable Microbiome Network Inference",
+      "post_file": "2026-11-30-phymapnet-um-framework-bayesiano-guiado-por-filogenia-para-i.md",
+      "published_at": "2026-11-30"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag892",
+      "title": "EpiTADformer: A Transformer-Based Model for High-Resolution TAD Boundary Detection Us-ing Epigenomic Signal Embeddings",
+      "post_file": "2026-11-30-desvendando-a-arquitetura-3d-do-genoma-epitadformer-um-model.md",
+      "published_at": "2026-11-30"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag891",
+      "title": "nf-hlamajority: an automated Nextflow pipeline for consensus HLA genotyping in neoantigen prediction workflows",
+      "post_file": "2026-11-30-nf-hlamajority-elevando-a-precisao-da-genotipagem-de-hla-com.md",
+      "published_at": "2026-11-30"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag869",
+      "title": "VGICs-pred: a homology-controlled protein language model method for voltage-gated ion channel annotation and exploratory sequence-feature analysis",
+      "post_file": "2026-11-30-vgics-pred-desvendando-canais-ionicos-dependentes-de-voltage.md",
+      "published_at": "2026-11-30"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag875",
+      "title": "Parameter-Efficient Multi-Modal Protein Representation Learning with CLASP",
+      "post_file": "2026-11-30-clasp-um-framework-tri-modal-eficiente-em-parametros-para-ap.md",
+      "published_at": "2026-11-30"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag830",
+      "title": "Bridging graph and pairwise learning for gene regulatory network inference from scRNA-seq data",
+      "post_file": "2026-11-30-desvendando-a-regulacao-genica-em-nivel-de-celula-unica-scgp.md",
+      "published_at": "2026-11-30"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag838",
+      "title": "ReMoD-Mol: reliability-aware multimodal learning with descriptor-guided knowledge distillation for molecular property prediction",
+      "post_file": "2026-11-30-remod-mol-aprendizado-multimodal-confiavel-e-destilacao-de-c.md",
+      "published_at": "2026-11-30"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag828",
+      "title": "Meta2Data: automated data processing for large scale microbiome data re-analysis",
+      "post_file": "2026-11-30-meta2data-um-pipeline-automatizado-para-a-reanalise-em-larga.md",
+      "published_at": "2026-11-30"
     }
   ]
 }
