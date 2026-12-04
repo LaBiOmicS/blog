@@ -87,7 +87,12 @@
     "10.1093/bioinformatics/btag897",
     "10.1093/bioinformatics/btag906",
     "10.1038/s41592-026-03248-x",
-    "10.1038/s41467-026-79234-w"
+    "10.1038/s41467-026-79234-w",
+    "10.1093/bioinformatics/btag914",
+    "10.1093/nar/gkag1243",
+    "10.1093/bioinformatics/btag833",
+    "10.1126/science.aef6372",
+    "10.1371/journal.pcbi.1013855"
   ],
   "articles": [
     {
@@ -617,6 +622,36 @@
       "title": "Machine learning models identify compounds that mimic alcoholic flavor perception in alcohol-free beverages",
       "post_file": "2026-12-03-modelos-de-aprendizado-de-maquina-e-analise-de-informacao-mu.md",
       "published_at": "2026-12-03"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag914",
+      "title": "CAMPP: A benchmark for continuous evaluation of human phenotype prediction from shotgun metagenomic data",
+      "post_file": "2026-12-04-bioinformatica-em-foco-campp-a-benchmark-for-continuous-eval.md",
+      "published_at": "2026-12-04"
+    },
+    {
+      "doi": "10.1093/nar/gkag1243",
+      "title": "VMH 2.0: a knowledge base connecting human and microbial metabolism with nutrition, drugs, and disease",
+      "post_file": "2026-12-04-vmh-20-uma-base-de-conhecimento-integrada-para-modelagem-met.md",
+      "published_at": "2026-12-04"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag833",
+      "title": "Kinetic model comparison identifies RNA trajectories consistent with post-export processing",
+      "post_file": "2026-12-04-bioinformatica-em-foco-kinetic-model-comparison-identifies-r.md",
+      "published_at": "2026-12-04"
+    },
+    {
+      "doi": "10.1126/science.aef6372",
+      "title": "Electronic DNA functions in electrochemical transistors",
+      "post_file": "2026-12-04-bioinformatica-em-foco-electronic-dna-functions-in-electroch.md",
+      "published_at": "2026-12-04"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1013855",
+      "title": "Systematic comparison of color representations between humans and deep neural networks: Towards predicting human color perception in a vast color space",
+      "post_file": "2026-12-04-bioinformatica-em-foco-systematic-comparison-of-color-repres.md",
+      "published_at": "2026-12-04"
     }
   ]
 }
