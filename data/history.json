@@ -92,7 +92,9 @@
     "10.1093/nar/gkag1243",
     "10.1093/bioinformatics/btag833",
     "10.1126/science.aef6372",
-    "10.1371/journal.pcbi.1013855"
+    "10.1371/journal.pcbi.1013855",
+    "10.1186/s12859-026-06719-2",
+    "10.1038/s41467-026-78789-y"
   ],
   "articles": [
     {
@@ -652,6 +654,18 @@
       "title": "Systematic comparison of color representations between humans and deep neural networks: Towards predicting human color perception in a vast color space",
       "post_file": "2026-12-04-bioinformatica-em-foco-systematic-comparison-of-color-repres.md",
       "published_at": "2026-12-04"
+    },
+    {
+      "doi": "10.1186/s12859-026-06719-2",
+      "title": "Enhancing QSAR-based prediction of acetylcholinesterase inhibitors via RA-SMOGN data augmentation and explainable machine learning",
+      "post_file": "2026-12-05-aprimoramento-de-modelos-qsar-para-inibidores-da-acetilcolin.md",
+      "published_at": "2026-12-05"
+    },
+    {
+      "doi": "10.1038/s41467-026-78789-y",
+      "title": "Model-guided discovery of bat coronaviruses and paramyxoviruses in contemporary natural history collections",
+      "post_file": "2026-12-05-mineracao-viromica-guiada-por-aprendizado-de-maquina-descobe.md",
+      "published_at": "2026-12-05"
     }
   ]
 }
