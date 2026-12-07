@@ -94,7 +94,11 @@
     "10.1126/science.aef6372",
     "10.1371/journal.pcbi.1013855",
     "10.1186/s12859-026-06719-2",
-    "10.1038/s41467-026-78789-y"
+    "10.1038/s41467-026-78789-y",
+    "10.1093/ismejo/wrag303",
+    "10.1093/bioinformatics/btag883",
+    "10.1093/ismejo/wrag302",
+    "10.1038/s41467-026-79714-z"
   ],
   "articles": [
     {
@@ -666,6 +670,30 @@
       "title": "Model-guided discovery of bat coronaviruses and paramyxoviruses in contemporary natural history collections",
       "post_file": "2026-12-05-mineracao-viromica-guiada-por-aprendizado-de-maquina-descobe.md",
       "published_at": "2026-12-05"
+    },
+    {
+      "doi": "10.1093/ismejo/wrag303",
+      "title": "Global biogeography and ecological significance of lake viromes",
+      "post_file": "2026-12-07-biogeografia-global-e-ecologia-de-viromes-lacustres-revelada.md",
+      "published_at": "2026-12-07"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag883",
+      "title": "scSAGA: Single-cell Sampled Gromov Wasserstein Alignment for Scalable and Memory-efficient Integration of Multi-modal Single Cell Data",
+      "post_file": "2026-12-07-scsaga-alinhamento-de-gromov-wasserstein-amostrado-para-inte.md",
+      "published_at": "2026-12-07"
+    },
+    {
+      "doi": "10.1093/ismejo/wrag302",
+      "title": "Signaling metabolites spatially organize a multispecies mutualism in the soil microbiome",
+      "post_file": "2026-12-07-metabolomica-e-sinalizacao-quimica-na-organizacao-espacial-d.md",
+      "published_at": "2026-12-07"
+    },
+    {
+      "doi": "10.1038/s41467-026-79714-z",
+      "title": "Emergent weight morphologies in deep neural networks",
+      "post_file": "2026-12-07-morfologias-de-pesos-emergentes-em-redes-neurais-profundas-u.md",
+      "published_at": "2026-12-07"
     }
   ]
 }
