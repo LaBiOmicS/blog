@@ -98,7 +98,14 @@
     "10.1093/ismejo/wrag303",
     "10.1093/bioinformatics/btag883",
     "10.1093/ismejo/wrag302",
-    "10.1038/s41467-026-79714-z"
+    "10.1038/s41467-026-79714-z",
+    "10.1093/bioinformatics/btag922",
+    "10.1093/nar/gkag1200",
+    "10.1093/bioinformatics/btag919",
+    "10.1038/s41592-026-03386-2",
+    "10.1038/s41592-026-03313-5",
+    "10.1038/s41592-026-03292-7",
+    "10.1038/s41467-026-79147-8"
   ],
   "articles": [
     {
@@ -694,6 +701,48 @@
       "title": "Emergent weight morphologies in deep neural networks",
       "post_file": "2026-12-07-morfologias-de-pesos-emergentes-em-redes-neurais-profundas-u.md",
       "published_at": "2026-12-07"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag922",
+      "title": "RBP-FAM: Sequence-Input Functional Annotation of RNA-Binding Proteins Using Graph Neural Networks and AlphaFold3-Derived Representations",
+      "post_file": "2026-12-08-anotacao-funcional-de-proteinas-de-ligacao-ao-rna-mediada-po.md",
+      "published_at": "2026-12-08"
+    },
+    {
+      "doi": "10.1093/nar/gkag1200",
+      "title": "GENCODE 2027: reference gene annotation for human and mouse",
+      "post_file": "2026-12-08-anotacao-genica-de-alta-precisao-em-escala-genomica-integrac.md",
+      "published_at": "2026-12-08"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag919",
+      "title": "GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models",
+      "post_file": "2026-12-08-gfmbench-api-padronizacao-e-benchmarking-de-modelos-de-funda.md",
+      "published_at": "2026-12-08"
+    },
+    {
+      "doi": "10.1038/s41592-026-03386-2",
+      "title": "Distinct chromatin checkpoints regulate peripheral T cell clonal selection as revealed by single-cell TAI-seq",
+      "post_file": "2026-12-08-desvendando-checkpoints-de-cromatina-e-repertorio-imune-com.md",
+      "published_at": "2026-12-08"
+    },
+    {
+      "doi": "10.1038/s41592-026-03313-5",
+      "title": "Nucleic acid sequence design and protein-DNA specificity prediction with NA-MPNN",
+      "post_file": "2026-12-08-bioinformatica-em-foco-nucleic-acid-sequence-design-and-prot.md",
+      "published_at": "2026-12-08"
+    },
+    {
+      "doi": "10.1038/s41592-026-03292-7",
+      "title": "Optimizing biophysical large-scale brain circuit models with deep neural networks",
+      "post_file": "2026-12-08-aceleracao-de-modelos-biofisicos-cerebrais-em-escala-populac.md",
+      "published_at": "2026-12-08"
+    },
+    {
+      "doi": "10.1038/s41467-026-79147-8",
+      "title": "The vicious cycle of extreme cold and global disparities in heating-related carbon emissions",
+      "post_file": "2026-12-08-modelagem-de-aprendizado-de-maquina-duplo-para-estimacao-cau.md",
+      "published_at": "2026-12-08"
     }
   ]
 }
