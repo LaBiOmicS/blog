@@ -105,7 +105,10 @@
     "10.1038/s41592-026-03386-2",
     "10.1038/s41592-026-03313-5",
     "10.1038/s41592-026-03292-7",
-    "10.1038/s41467-026-79147-8"
+    "10.1038/s41467-026-79147-8",
+    "10.1371/journal.pcbi.1014984",
+    "10.1371/journal.pcbi.1015009",
+    "10.1371/journal.pcbi.1015001"
   ],
   "articles": [
     {
@@ -743,6 +746,24 @@
       "title": "The vicious cycle of extreme cold and global disparities in heating-related carbon emissions",
       "post_file": "2026-12-08-modelagem-de-aprendizado-de-maquina-duplo-para-estimacao-cau.md",
       "published_at": "2026-12-08"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1014984",
+      "title": "A biologically-grounded cerebellar spiking network model with realistic synaptic transmission captures complex circuit dynamics",
+      "post_file": "2026-12-10-modelagem-computacional-de-redes-neurais-espiculadas-do-cere.md",
+      "published_at": "2026-12-10"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015009",
+      "title": "GCB-MCDRP: Graph contrastive bilinear interactive attention framework for multi-omics cancer drug response prediction",
+      "post_file": "2026-12-10-gcb-mcdrp-predicao-de-resposta-a-drogas-em-cancer-via-aprend.md",
+      "published_at": "2026-12-10"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015001",
+      "title": "Ten quick tips for mitigating dual-use risks when using artificial intelligence with biological sequences",
+      "post_file": "2026-12-10-mitigacao-de-riscos-de-duplo-uso-em-inteligencia-artificial.md",
+      "published_at": "2026-12-10"
     }
   ]
 }
