@@ -108,7 +108,9 @@
     "10.1038/s41467-026-79147-8",
     "10.1371/journal.pcbi.1014984",
     "10.1371/journal.pcbi.1015009",
-    "10.1371/journal.pcbi.1015001"
+    "10.1371/journal.pcbi.1015001",
+    "10.1038/s41592-026-03376-4",
+    "10.1038/s41592-026-03383-5"
   ],
   "articles": [
     {
@@ -764,6 +766,18 @@
       "title": "Ten quick tips for mitigating dual-use risks when using artificial intelligence with biological sequences",
       "post_file": "2026-12-10-mitigacao-de-riscos-de-duplo-uso-em-inteligencia-artificial.md",
       "published_at": "2026-12-10"
+    },
+    {
+      "doi": "10.1038/s41592-026-03376-4",
+      "title": "Neural spectral prediction for structure annotation with tandem mass spectrometry",
+      "post_file": "2026-12-11-anotacao-estrutural-de-precisao-em-metabolomica-via-aprendiz.md",
+      "published_at": "2026-12-11"
+    },
+    {
+      "doi": "10.1038/s41592-026-03383-5",
+      "title": "An automated proximity proteomics platform for unbiased method benchmarking and cross-verification",
+      "post_file": "2026-12-11-plataforma-automatizada-de-proteomica-de-proximidade-para-be.md",
+      "published_at": "2026-12-11"
     }
   ]
 }
