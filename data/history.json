@@ -110,7 +110,13 @@
     "10.1371/journal.pcbi.1015009",
     "10.1371/journal.pcbi.1015001",
     "10.1038/s41592-026-03376-4",
-    "10.1038/s41592-026-03383-5"
+    "10.1038/s41592-026-03383-5",
+    "10.1093/bioinformatics/btag910",
+    "10.1093/bioinformatics/btag935",
+    "10.1093/bioinformatics/btag933",
+    "10.1186/s12864-026-13473-5",
+    "10.1016/j.cell.2026.11.017",
+    "10.1016/j.cell.2026.09.017"
   ],
   "articles": [
     {
@@ -778,6 +784,42 @@
       "title": "An automated proximity proteomics platform for unbiased method benchmarking and cross-verification",
       "post_file": "2026-12-11-plataforma-automatizada-de-proteomica-de-proximidade-para-be.md",
       "published_at": "2026-12-11"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag910",
+      "title": "CyclicBoltz1, structural prediction and design model of cyclic peptides and complexes containing non-canonical amino acids using AlphaFold 3 Framework",
+      "post_file": "2026-12-12-bioinformatica-em-foco-cyclicboltz1-structural-prediction-an.md",
+      "published_at": "2026-12-12"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag935",
+      "title": "RPcontact: improving RNA-protein contact prediction using language models",
+      "post_file": "2026-12-12-rpcontact-previsao-de-contatos-rna-proteina-baseada-em-model.md",
+      "published_at": "2026-12-12"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag933",
+      "title": "CAFT: A Compositional Log-Linear Model for Microbiome Data with Zero Cells",
+      "post_file": "2026-12-12-caft-um-modelo-estatistico-log-linear-para-analise-de-abunda.md",
+      "published_at": "2026-12-12"
+    },
+    {
+      "doi": "10.1186/s12864-026-13473-5",
+      "title": "Chromosome-scale genome of a twig-girdler longhorn beetle reveals clustered genomic organization of herbivory-linked functions",
+      "post_file": "2026-12-12-montagem-em-escala-cromossomica-e-organizacao-superlocus-rev.md",
+      "published_at": "2026-12-12"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.017",
+      "title": "Learning patient similarity from tumor genomics for precision oncology",
+      "post_file": "2026-12-12-aprendizado-profundo-de-similaridade-de-pacientes-a-partir-d.md",
+      "published_at": "2026-12-12"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.09.017",
+      "title": "Mapping transcriptional responses to cellular perturbations with RNA fingerprinting",
+      "post_file": "2026-12-12-mapeamento-de-respostas-transcricionais-e-atribuicao-causal.md",
+      "published_at": "2026-12-12"
     }
   ]
 }
