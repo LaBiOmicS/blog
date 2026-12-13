@@ -116,7 +116,11 @@
     "10.1093/bioinformatics/btag933",
     "10.1186/s12864-026-13473-5",
     "10.1016/j.cell.2026.11.017",
-    "10.1016/j.cell.2026.09.017"
+    "10.1016/j.cell.2026.09.017",
+    "10.1093/nar/gkag1161",
+    "10.1038/s41592-026-03366-6",
+    "10.1038/s41592-026-03388-0",
+    "10.1038/s41467-026-79929-0"
   ],
   "articles": [
     {
@@ -820,6 +824,30 @@
       "title": "Mapping transcriptional responses to cellular perturbations with RNA fingerprinting",
       "post_file": "2026-12-12-mapeamento-de-respostas-transcricionais-e-atribuicao-causal.md",
       "published_at": "2026-12-12"
+    },
+    {
+      "doi": "10.1093/nar/gkag1161",
+      "title": "MIBiG 5.0: advancing biosynthetic gene cluster curation through global collaboration",
+      "post_file": "2026-12-13-mibig-50-aprimoramento-de-padroes-de-dados-e-mineracao-de-ag.md",
+      "published_at": "2026-12-13"
+    },
+    {
+      "doi": "10.1038/s41592-026-03366-6",
+      "title": "Dissection of context-dependent RNA colocalization landscapes from subcellular spatial transcriptomics data",
+      "post_file": "2026-12-13-desvendando-paisagens-de-colocalizacao-de-rna-por-meio-de-re.md",
+      "published_at": "2026-12-13"
+    },
+    {
+      "doi": "10.1038/s41592-026-03388-0",
+      "title": "Deep learning-enabled label-free multimodal volumetric imaging of intracellular dynamics and metabolism in live cells",
+      "post_file": "2026-12-13-deep-learning-enabled-label-free-multimodal-volumetric-imagi.md",
+      "published_at": "2026-12-13"
+    },
+    {
+      "doi": "10.1038/s41467-026-79929-0",
+      "title": "High-order tensor neural network for iteration-free structure relaxation",
+      "post_file": "2026-12-13-hotrelax-rede-neural-de-mensagens-de-alta-ordem-para-relaxam.md",
+      "published_at": "2026-12-13"
     }
   ]
 }
