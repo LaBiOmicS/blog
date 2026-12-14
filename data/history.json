@@ -120,7 +120,8 @@
     "10.1093/nar/gkag1161",
     "10.1038/s41592-026-03366-6",
     "10.1038/s41592-026-03388-0",
-    "10.1038/s41467-026-79929-0"
+    "10.1038/s41467-026-79929-0",
+    "10.1093/gigascience/giag105"
   ],
   "articles": [
     {
@@ -848,6 +849,12 @@
       "title": "High-order tensor neural network for iteration-free structure relaxation",
       "post_file": "2026-12-13-hotrelax-rede-neural-de-mensagens-de-alta-ordem-para-relaxam.md",
       "published_at": "2026-12-13"
+    },
+    {
+      "doi": "10.1093/gigascience/giag105",
+      "title": "PanVariants: Best Practice for Pangenome-based Variant Calling Pipeline and Framework",
+      "post_file": "2026-12-14-panvariants-um-framework-computacional-baseado-em-pan-genomi.md",
+      "published_at": "2026-12-14"
     }
   ]
 }
