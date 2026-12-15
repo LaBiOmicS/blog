@@ -121,7 +121,10 @@
     "10.1038/s41592-026-03366-6",
     "10.1038/s41592-026-03388-0",
     "10.1038/s41467-026-79929-0",
-    "10.1093/gigascience/giag105"
+    "10.1093/gigascience/giag105",
+    "10.1093/bioinformatics/btag940",
+    "10.1371/journal.pcbi.1015011",
+    "10.1038/s41467-026-80297-y"
   ],
   "articles": [
     {
@@ -855,6 +858,24 @@
       "title": "PanVariants: Best Practice for Pangenome-based Variant Calling Pipeline and Framework",
       "post_file": "2026-12-14-panvariants-um-framework-computacional-baseado-em-pan-genomi.md",
       "published_at": "2026-12-14"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag940",
+      "title": "ToxKAN: A Knowledge-Guided Kolmogorov-Arnold Framework for Mechanistic Drug Toxicity Prediction",
+      "post_file": "2026-12-15-toxkan-uma-abordagem-baseada-em-redes-kolmogorov-arnold-guia.md",
+      "published_at": "2026-12-15"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015011",
+      "title": "Long-range input to cortical microcircuits shapes EEG-BOLD correlation",
+      "post_file": "2026-12-15-modelagem-computacional-multiescala-de-microcircuitos-cortic.md",
+      "published_at": "2026-12-15"
+    },
+    {
+      "doi": "10.1038/s41467-026-80297-y",
+      "title": "Single-platform nanopore sequencing enables diploid telomere-to-telomere genome assembly and haplotype-resolved 3D chromatin maps",
+      "post_file": "2026-12-15-montagem-de-genomas-diploides-telomero-a-telomero-e-mapeamen.md",
+      "published_at": "2026-12-15"
     }
   ]
 }
