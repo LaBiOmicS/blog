@@ -129,7 +129,14 @@
     "10.1093/ismejo/wrag315",
     "10.1371/journal.pcbi.1015000",
     "10.1371/journal.pcbi.1015003",
-    "10.1038/s41467-026-79587-2"
+    "10.1038/s41467-026-79587-2",
+    "10.1093/nar/gkag1194",
+    "10.1093/bioinformatics/btag703",
+    "10.1038/s41588-026-02874-7",
+    "10.1038/s41588-026-02837-y",
+    "10.1038/s41592-026-03343-z",
+    "10.1038/s41592-026-03410-5",
+    "10.1186/s12859-026-06805-5"
   ],
   "articles": [
     {
@@ -910,6 +917,48 @@
       "doi": "10.1038/s41467-026-79587-2",
       "title": "Population genomics of four-dimensional cardiac motion reveals non-myocyte regulatory programmes",
       "post_file": "2026-12-16-desvendando-programas-regulatorios-nao-miociticos-por-meio-d.md",
+      "published_at": "2026-12-16"
+    },
+    {
+      "doi": "10.1093/nar/gkag1194",
+      "title": "Ensembl 2027",
+      "post_file": "2026-12-16-bioinformatica-em-foco-ensembl-2027.md",
+      "published_at": "2026-12-16"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag703",
+      "title": "On the Compressibility of Domain-Specific AlphaFold Models: A Case Study in MHC-Peptide Structure Prediction",
+      "post_file": "2026-12-16-compactacao-de-modelos-baseados-no-alphafold-para-predicao-e.md",
+      "published_at": "2026-12-16"
+    },
+    {
+      "doi": "10.1038/s41588-026-02874-7",
+      "title": "Genetic and functional analysis of unproductive splicing using LeafCutter2",
+      "post_file": "2026-12-16-desvendando-o-splicing-improdutivo-com-leafcutter2-uma-abord.md",
+      "published_at": "2026-12-16"
+    },
+    {
+      "doi": "10.1038/s41588-026-02837-y",
+      "title": "Comparing tangible retinal image characteristics with deep learning features reveals their complementarity for gene association and disease prediction",
+      "post_file": "2026-12-16-integracao-de-deep-learning-e-caracteristicas-retinianas-tan.md",
+      "published_at": "2026-12-16"
+    },
+    {
+      "doi": "10.1038/s41592-026-03343-z",
+      "title": "Generative semantic multiplexing (SemaPlex) for accessible and scalable multiplexed fluorescence imaging",
+      "post_file": "2026-12-16-semaplex-desvendando-a-dinamica-celular-complexa-por-meio-de.md",
+      "published_at": "2026-12-16"
+    },
+    {
+      "doi": "10.1038/s41592-026-03410-5",
+      "title": "Mixture of experts enables efficient, effective and interpretable protein representation",
+      "post_file": "2026-12-16-proteinmoe-arquitetura-de-mistura-de-especialistas-para-mode.md",
+      "published_at": "2026-12-16"
+    },
+    {
+      "doi": "10.1186/s12859-026-06805-5",
+      "title": "ATLAS-Evo: an evidence-tiered benchmark framework for condition-aware cis-regulatory prediction",
+      "post_file": "2026-12-16-bioinformatica-em-foco-atlas-evo-an-evidence-tiered-benchmar.md",
       "published_at": "2026-12-16"
     }
   ]
