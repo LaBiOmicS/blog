@@ -124,7 +124,12 @@
     "10.1093/gigascience/giag105",
     "10.1093/bioinformatics/btag940",
     "10.1371/journal.pcbi.1015011",
-    "10.1038/s41467-026-80297-y"
+    "10.1038/s41467-026-80297-y",
+    "10.1093/ismejo/wrag314",
+    "10.1093/ismejo/wrag315",
+    "10.1371/journal.pcbi.1015000",
+    "10.1371/journal.pcbi.1015003",
+    "10.1038/s41467-026-79587-2"
   ],
   "articles": [
     {
@@ -876,6 +881,36 @@
       "title": "Single-platform nanopore sequencing enables diploid telomere-to-telomere genome assembly and haplotype-resolved 3D chromatin maps",
       "post_file": "2026-12-15-montagem-de-genomas-diploides-telomero-a-telomero-e-mapeamen.md",
       "published_at": "2026-12-15"
+    },
+    {
+      "doi": "10.1093/ismejo/wrag314",
+      "title": "Natural marine microbial populations harbour extensive hidden gene microdiversity organized into sequence families and ecologically structured",
+      "post_file": "2026-12-16-bioinformatica-em-foco-natural-marine-microbial-populations.md",
+      "published_at": "2026-12-16"
+    },
+    {
+      "doi": "10.1093/ismejo/wrag315",
+      "title": "The core gut microbe Barnesiella viscericola in geese is associated with uric acid homeostasis and potential probiotic benefits",
+      "post_file": "2026-12-16-mineracao-metagenomica-e-analise-shotgun-revelam-barnesiella.md",
+      "published_at": "2026-12-16"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015000",
+      "title": "MORPH: Integrating multi-scale priors from driver-centric targeted regulation to pathway crosstalk for interpretable cancer prognosis",
+      "post_file": "2026-12-16-morph-integracao-de-priores-multiescala-via-redes-de-regulac.md",
+      "published_at": "2026-12-16"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015003",
+      "title": "Mutation-informed sequence learning reveals a proteome-scale grammar of molecular interactions",
+      "post_file": "2026-12-16-bioinformatica-em-foco-mutation-informed-sequence-learning-r.md",
+      "published_at": "2026-12-16"
+    },
+    {
+      "doi": "10.1038/s41467-026-79587-2",
+      "title": "Population genomics of four-dimensional cardiac motion reveals non-myocyte regulatory programmes",
+      "post_file": "2026-12-16-desvendando-programas-regulatorios-nao-miociticos-por-meio-d.md",
+      "published_at": "2026-12-16"
     }
   ]
 }
