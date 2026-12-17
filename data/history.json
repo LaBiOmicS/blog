@@ -136,7 +136,15 @@
     "10.1038/s41588-026-02837-y",
     "10.1038/s41592-026-03343-z",
     "10.1038/s41592-026-03410-5",
-    "10.1186/s12859-026-06805-5"
+    "10.1186/s12859-026-06805-5",
+    "10.1093/bioinformatics/btag941",
+    "10.1093/bioinformatics/btag936",
+    "10.1038/s41467-026-79867-x",
+    "10.1093/bioinformatics/btag902",
+    "10.1371/journal.pcbi.1015019",
+    "10.1371/journal.pcbi.1013964",
+    "10.1093/ismejo/wrag318",
+    "10.1093/ismejo/wrag317"
   ],
   "articles": [
     {
@@ -960,6 +968,54 @@
       "title": "ATLAS-Evo: an evidence-tiered benchmark framework for condition-aware cis-regulatory prediction",
       "post_file": "2026-12-16-bioinformatica-em-foco-atlas-evo-an-evidence-tiered-benchmar.md",
       "published_at": "2026-12-16"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag941",
+      "title": "Identifying Treatment Related Signatures In Glioblastoma Using KaleidoCell",
+      "post_file": "2026-12-17-bioinformatica-em-foco-identifying-treatment-related-signatu.md",
+      "published_at": "2026-12-17"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag936",
+      "title": "Modelling the Brain Structural Modulation on Genetic Predisposition Enables Personalised Ischaemic Stroke Risk Prediction",
+      "post_file": "2026-12-17-bioinformatica-em-foco-modelling-the-brain-structural-modula.md",
+      "published_at": "2026-12-17"
+    },
+    {
+      "doi": "10.1038/s41467-026-79867-x",
+      "title": "Prokaryotic insertion sequences of Earth's biomes",
+      "post_file": "2026-12-17-bioinformatica-em-foco-prokaryotic-insertion-sequences-of-ea.md",
+      "published_at": "2026-12-17"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag902",
+      "title": "Bioinformatics, machine learning, and in vitro experiments elucidate the comorbid mechanisms of the aqueous extract of Flueggea virosa in osteoarthritis and rheumatoid arthritis: TNF and STAT3 are key target proteins",
+      "post_file": "2026-12-17-bioinformatica-em-foco-bioinformatics-machine-learning-and-i.md",
+      "published_at": "2026-12-17"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015019",
+      "title": "Interpretable geometric grammar reveals β-fold boundaries and architectural signatures",
+      "post_file": "2026-12-17-bioinformatica-em-foco-interpretable-geometric-grammar-revea.md",
+      "published_at": "2026-12-17"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1013964",
+      "title": "Impacts of heminode disruption on auditory processing of noisy sound stimuli",
+      "post_file": "2026-12-17-modelagem-computacional-e-redes-neurais-binaurais-revelam-o.md",
+      "published_at": "2026-12-17"
+    },
+    {
+      "doi": "10.1093/ismejo/wrag318",
+      "title": "Cyanobacterial siderophore cyanochelin B serves as public good for heterotrophic community members",
+      "post_file": "2026-12-17-mineracao-metagenomica-e-transcriptomica-revelam-o-siderofor.md",
+      "published_at": "2026-12-17"
+    },
+    {
+      "doi": "10.1093/ismejo/wrag317",
+      "title": "Living together apart - evolutionary asynchrony of three lichen cohabitants revealed by landscape metagenomics",
+      "post_file": "2026-12-17-bioinformatica-em-foco-living-together-apart-evolutionary-as.md",
+      "published_at": "2026-12-17"
     }
   ]
 }
