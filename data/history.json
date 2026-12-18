@@ -144,7 +144,16 @@
     "10.1371/journal.pcbi.1015019",
     "10.1371/journal.pcbi.1013964",
     "10.1093/ismejo/wrag318",
-    "10.1093/ismejo/wrag317"
+    "10.1093/ismejo/wrag317",
+    "10.1038/s41592-026-03409-y",
+    "10.1038/s41592-026-03353-x",
+    "10.1038/s41588-026-02848-9",
+    "10.1371/journal.pcbi.1014286",
+    "10.1371/journal.pcbi.1014973",
+    "10.1371/journal.pcbi.1015013",
+    "10.1371/journal.pcbi.1015015",
+    "10.1371/journal.pcbi.1015023",
+    "10.1093/bioinformatics/btag948"
   ],
   "articles": [
     {
@@ -1016,6 +1025,60 @@
       "title": "Living together apart - evolutionary asynchrony of three lichen cohabitants revealed by landscape metagenomics",
       "post_file": "2026-12-17-bioinformatica-em-foco-living-together-apart-evolutionary-as.md",
       "published_at": "2026-12-17"
+    },
+    {
+      "doi": "10.1038/s41592-026-03409-y",
+      "title": "TomoSegNet: augmented membrane segmentation for cryo-electron tomography by simulating the cellular context",
+      "post_file": "2026-12-18-bioinformatica-em-foco-tomosegnet-augmented-membrane-segment.md",
+      "published_at": "2026-12-18"
+    },
+    {
+      "doi": "10.1038/s41592-026-03353-x",
+      "title": "LongBench: a bulk and single-cell reference dataset for benchmarking long-read RNA sequencing",
+      "post_file": "2026-12-18-bioinformatica-em-foco-longbench-a-bulk-and-single-cell-refe.md",
+      "published_at": "2026-12-18"
+    },
+    {
+      "doi": "10.1038/s41588-026-02848-9",
+      "title": "Simple models of nonrandom mating and environmental transmission bias standard human genetics statistical methods",
+      "post_file": "2026-12-18-bioinformatica-em-foco-simple-models-of-nonrandom-mating-and.md",
+      "published_at": "2026-12-18"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1014286",
+      "title": "Reduced-precision stochastic simulation for mathematical biology",
+      "post_file": "2026-12-18-simulacao-estocastica-de-precisao-reduzida-modelagem-matemat.md",
+      "published_at": "2026-12-18"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1014973",
+      "title": "Rawk: Metabolic pathway local enrichment analysis via random walks on metabolic reaction network",
+      "post_file": "2026-12-18-bioinformatica-em-foco-rawk-metabolic-pathway-local-enrichme.md",
+      "published_at": "2026-12-18"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015013",
+      "title": "Distinct computations underlie movement error parsing during implicit motor adaptation and perturbation detection",
+      "post_file": "2026-12-18-modelagem-computacional-e-inferencia-bayesiana-revelam-estra.md",
+      "published_at": "2026-12-18"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015015",
+      "title": "Ten quick tips for releasing trustworthy bioinformatics tools built with artificial intelligence",
+      "post_file": "2026-12-18-bioinformatica-em-foco-ten-quick-tips-for-releasing-trustwor.md",
+      "published_at": "2026-12-18"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015023",
+      "title": "Balancing inhibition and sparsity for stable, accurate cerebellar learning",
+      "post_file": "2026-12-18-modelagem-computacional-de-circuitos-cerebelares-revela-o-pa.md",
+      "published_at": "2026-12-18"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag948",
+      "title": "TEDlm: domain-centric protein language models for homology, contact, and function prediction",
+      "post_file": "2026-12-18-bioinformatica-em-foco-tedlm-domain-centric-protein-language.md",
+      "published_at": "2026-12-18"
     }
   ]
 }
