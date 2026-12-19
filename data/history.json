@@ -153,7 +153,10 @@
     "10.1371/journal.pcbi.1015013",
     "10.1371/journal.pcbi.1015015",
     "10.1371/journal.pcbi.1015023",
-    "10.1093/bioinformatics/btag948"
+    "10.1093/bioinformatics/btag948",
+    "10.1038/s41467-026-79645-9",
+    "10.1371/journal.pcbi.1014453",
+    "10.1093/nar/gkag1277"
   ],
   "articles": [
     {
@@ -1079,6 +1082,24 @@
       "title": "TEDlm: domain-centric protein language models for homology, contact, and function prediction",
       "post_file": "2026-12-18-bioinformatica-em-foco-tedlm-domain-centric-protein-language.md",
       "published_at": "2026-12-18"
+    },
+    {
+      "doi": "10.1038/s41467-026-79645-9",
+      "title": "Critical dynamics governs deep learning, enhancing performance, enabling continual learning and mitigating model collapse",
+      "post_file": "2026-12-19-bioinformatica-em-foco-critical-dynamics-governs-deep-learni.md",
+      "published_at": "2026-12-19"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1014453",
+      "title": "Validation of a multiscale Hill-type actuator against comprehensive benchmarks of motor unit and muscle force measurements",
+      "post_file": "2026-12-19-validacao-sistematica-de-um-atuador-neuromuscular-do-tipo-hi.md",
+      "published_at": "2026-12-19"
+    },
+    {
+      "doi": "10.1093/nar/gkag1277",
+      "title": "EnhancerAtlas 3.0: an expanded resource for enhancer annotation and target gene prediction across 1627 tissue/cell types in 26 species",
+      "post_file": "2026-12-19-enhanceratlas-30-mineracao-em-larga-escala-e-machine-learnin.md",
+      "published_at": "2026-12-19"
     }
   ]
 }
