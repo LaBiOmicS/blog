@@ -156,7 +156,8 @@
     "10.1093/bioinformatics/btag948",
     "10.1038/s41467-026-79645-9",
     "10.1371/journal.pcbi.1014453",
-    "10.1093/nar/gkag1277"
+    "10.1093/nar/gkag1277",
+    "10.1186/s12864-026-13708-5"
   ],
   "articles": [
     {
@@ -1100,6 +1101,12 @@
       "title": "EnhancerAtlas 3.0: an expanded resource for enhancer annotation and target gene prediction across 1627 tissue/cell types in 26 species",
       "post_file": "2026-12-19-enhanceratlas-30-mineracao-em-larga-escala-e-machine-learnin.md",
       "published_at": "2026-12-19"
+    },
+    {
+      "doi": "10.1186/s12864-026-13708-5",
+      "title": "Digital cytometry across biological use-case scenarios and downstream analyses based on controlled in vitro bulk mixtures",
+      "post_file": "2026-12-20-desvendando-a-citometria-digital-benchmarking-computacional.md",
+      "published_at": "2026-12-20"
     }
   ]
 }
