@@ -157,7 +157,8 @@
     "10.1038/s41467-026-79645-9",
     "10.1371/journal.pcbi.1014453",
     "10.1093/nar/gkag1277",
-    "10.1186/s12864-026-13708-5"
+    "10.1186/s12864-026-13708-5",
+    "10.1093/bioinformatics/btag951"
   ],
   "articles": [
     {
@@ -1107,6 +1108,12 @@
       "title": "Digital cytometry across biological use-case scenarios and downstream analyses based on controlled in vitro bulk mixtures",
       "post_file": "2026-12-20-desvendando-a-citometria-digital-benchmarking-computacional.md",
       "published_at": "2026-12-20"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag951",
+      "title": "MechaGRN: A Mechanism-Guided Directional Graph Network for Gene Regulatory Network Inference",
+      "post_file": "2026-12-21-bioinformatica-em-foco-mechagrn-a-mechanism-guided-direction.md",
+      "published_at": "2026-12-21"
     }
   ]
 }
