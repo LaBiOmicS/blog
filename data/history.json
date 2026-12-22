@@ -158,7 +158,17 @@
     "10.1371/journal.pcbi.1014453",
     "10.1093/nar/gkag1277",
     "10.1186/s12864-026-13708-5",
-    "10.1093/bioinformatics/btag951"
+    "10.1093/bioinformatics/btag951",
+    "10.1093/gigascience/giag109",
+    "10.1093/bioinformatics/btag950",
+    "10.1038/s41592-026-03293-6",
+    "10.1038/s41592-026-03389-z",
+    "10.1038/s41592-026-03322-4",
+    "10.1038/s41592-026-03390-6",
+    "10.1371/journal.pcbi.1015020",
+    "10.1371/journal.pcbi.1015027",
+    "10.1371/journal.pcbi.1015028",
+    "10.1371/journal.pcbi.1015012"
   ],
   "articles": [
     {
@@ -1114,6 +1124,66 @@
       "title": "MechaGRN: A Mechanism-Guided Directional Graph Network for Gene Regulatory Network Inference",
       "post_file": "2026-12-21-bioinformatica-em-foco-mechagrn-a-mechanism-guided-direction.md",
       "published_at": "2026-12-21"
+    },
+    {
+      "doi": "10.1093/gigascience/giag109",
+      "title": "SIGMA: Signature-based identification of targeted cell types in scRNA-seq using Gaussian mixture models",
+      "post_file": "2026-12-22-bioinformatica-em-foco-sigma-signature-based-identification.md",
+      "published_at": "2026-12-22"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag950",
+      "title": "Generating Antigen-specific and Functional T-cell Receptors Conditioned on Single-cell Transcriptome",
+      "post_file": "2026-12-22-geracao-computacional-de-receptores-de-celulas-t-funcionais.md",
+      "published_at": "2026-12-22"
+    },
+    {
+      "doi": "10.1038/s41592-026-03293-6",
+      "title": "Template-based RNA structure prediction advanced through a blind code competition",
+      "post_file": "2026-12-22-bioinformatica-em-foco-template-based-rna-structure-predicti.md",
+      "published_at": "2026-12-22"
+    },
+    {
+      "doi": "10.1038/s41592-026-03389-z",
+      "title": "Boltz-1: democratizing biomolecular interaction modeling",
+      "post_file": "2026-12-22-bioinformatica-em-foco-boltz-1-democratizing-biomolecular-in.md",
+      "published_at": "2026-12-22"
+    },
+    {
+      "doi": "10.1038/s41592-026-03322-4",
+      "title": "An agentic AI spatial molecular foundation model of the brain",
+      "post_file": "2026-12-22-bioinformatica-em-foco-an-agentic-ai-spatial-molecular-found.md",
+      "published_at": "2026-12-22"
+    },
+    {
+      "doi": "10.1038/s41592-026-03390-6",
+      "title": "Accurate and fast segmentation of filaments and membranes in micrographs and tomograms with TARDIS-EM",
+      "post_file": "2026-12-22-segmentacao-ultra-rapida-e-acurada-de-filamentos-e-membranas.md",
+      "published_at": "2026-12-22"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015020",
+      "title": "Comp2GPR: A sequence-driven framework for gene-protein-reaction rule reconstruction",
+      "post_file": "2026-12-22-comp2gpr-um-framework-baseado-em-sequencias-para-reconstruca.md",
+      "published_at": "2026-12-22"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015027",
+      "title": "scHLC: Exploring the compressibility of single-cell foundation models with heterogeneous low-rank compression",
+      "post_file": "2026-12-22-bioinformatica-em-foco-schlc-exploring-the-compressibility-o.md",
+      "published_at": "2026-12-22"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015028",
+      "title": "STITCH: Spatial transcriptomics imputation via flow matching with internal learning",
+      "post_file": "2026-12-22-stitch-imputacao-em-transcriptomica-espacial-via-flow-matchi.md",
+      "published_at": "2026-12-22"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015012",
+      "title": "Evaluating generative structural models for intrinsically disordered proteins: Lessons from the first transactivation domain of p53",
+      "post_file": "2026-12-22-bioinformatica-em-foco-evaluating-generative-structural-mode.md",
+      "published_at": "2026-12-22"
     }
   ]
 }
