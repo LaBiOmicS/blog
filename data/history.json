@@ -168,7 +168,16 @@
     "10.1371/journal.pcbi.1015020",
     "10.1371/journal.pcbi.1015027",
     "10.1371/journal.pcbi.1015028",
-    "10.1371/journal.pcbi.1015012"
+    "10.1371/journal.pcbi.1015012",
+    "10.1038/s41588-026-02865-8",
+    "10.1038/s41588-026-02863-w",
+    "10.1038/s41467-026-79087-3",
+    "10.1371/journal.pcbi.1014545",
+    "10.1371/journal.pcbi.1015034",
+    "10.1371/journal.pcbi.1015030",
+    "10.1371/journal.pcbi.1015016",
+    "10.1371/journal.pcbi.1014055",
+    "10.1186/s12859-026-06798-1"
   ],
   "articles": [
     {
@@ -1184,6 +1193,60 @@
       "title": "Evaluating generative structural models for intrinsically disordered proteins: Lessons from the first transactivation domain of p53",
       "post_file": "2026-12-22-bioinformatica-em-foco-evaluating-generative-structural-mode.md",
       "published_at": "2026-12-22"
+    },
+    {
+      "doi": "10.1038/s41588-026-02865-8",
+      "title": "Dissection of core promoter syntax through single-nucleotide-resolution modeling of transcription initiation",
+      "post_file": "2026-12-23-decodificacao-da-sintaxe-de-promotores-centrais-por-meio-de.md",
+      "published_at": "2026-12-23"
+    },
+    {
+      "doi": "10.1038/s41588-026-02863-w",
+      "title": "Dissecting the cis-regulatory syntax of transcription initiation with deep learning",
+      "post_file": "2026-12-23-bioinformatica-em-foco-dissecting-the-cis-regulatory-syntax.md",
+      "published_at": "2026-12-23"
+    },
+    {
+      "doi": "10.1038/s41467-026-79087-3",
+      "title": "Electric vehicles accelerate pavement damage but deliver net climate and cost benefits",
+      "post_file": "2026-12-23-bioinformatica-em-foco-electric-vehicles-accelerate-pavement.md",
+      "published_at": "2026-12-23"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1014545",
+      "title": "Learning complex temporal dependencies via local synaptic plasticity",
+      "post_file": "2026-12-23-modelagem-computacional-de-dependencias-temporais-em-redes-n.md",
+      "published_at": "2026-12-23"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015034",
+      "title": "Integrated network pharmacology and transcriptomic meta-analysis identifies Alternaria alternata metabolites and host targets relevant to HIV latency",
+      "post_file": "2026-12-23-bioinformatica-em-foco-integrated-network-pharmacology-and-t.md",
+      "published_at": "2026-12-23"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015030",
+      "title": "Low-dimensional prefrontal representations of objects during working memory",
+      "post_file": "2026-12-23-bioinformatica-em-foco-low-dimensional-prefrontal-representa.md",
+      "published_at": "2026-12-23"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015016",
+      "title": "Nonparametric Bayesian contextual control: Integrating automatisation and prior knowledge for stable adaptive behaviour",
+      "post_file": "2026-12-23-bioinformatica-em-foco-nonparametric-bayesian-contextual-con.md",
+      "published_at": "2026-12-23"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1014055",
+      "title": "Computational modeling with The Virtual Brain derives pharmacodynamics of ketamine",
+      "post_file": "2026-12-23-modelagem-computacional-multiescala-no-framework-the-virtual.md",
+      "published_at": "2026-12-23"
+    },
+    {
+      "doi": "10.1186/s12859-026-06798-1",
+      "title": "Improved metagenomic analysis for all-food-sequencing with AFS-MetaCache2: Illumina vs. Nanopore",
+      "post_file": "2026-12-23-avancos-na-metagenomica-de-alimentos-o-desempenho-algoritmic.md",
+      "published_at": "2026-12-23"
     }
   ]
 }
