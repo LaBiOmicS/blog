@@ -177,7 +177,13 @@
     "10.1371/journal.pcbi.1015030",
     "10.1371/journal.pcbi.1015016",
     "10.1371/journal.pcbi.1014055",
-    "10.1186/s12859-026-06798-1"
+    "10.1186/s12859-026-06798-1",
+    "10.1038/s41586-026-11456-w",
+    "10.1038/s41592-026-03350-0",
+    "10.1038/s41467-026-80810-3",
+    "10.1038/s41467-026-80298-x",
+    "10.1371/journal.pcbi.1015033",
+    "10.1186/s12864-026-13691-x"
   ],
   "articles": [
     {
@@ -1247,6 +1253,42 @@
       "title": "Improved metagenomic analysis for all-food-sequencing with AFS-MetaCache2: Illumina vs. Nanopore",
       "post_file": "2026-12-23-avancos-na-metagenomica-de-alimentos-o-desempenho-algoritmic.md",
       "published_at": "2026-12-23"
+    },
+    {
+      "doi": "10.1038/s41586-026-11456-w",
+      "title": "On-chip training and planning with cognitive maps on a memristive chip",
+      "post_file": "2026-12-24-computacao-neuromorfica-baseada-em-memristores-para-aprendiz.md",
+      "published_at": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41592-026-03350-0",
+      "title": "Comprehensive atomic-scale 3D viral-host protein interactomes dissect key mechanisms of viral pathogenesis",
+      "post_file": "2026-12-24-mapeamento-em-escala-atomica-de-interactomas-virus-hospedeir.md",
+      "published_at": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41467-026-80810-3",
+      "title": "Beyond the training distribution: domain shift in protein machine learning",
+      "post_file": "2026-12-24-desafios-de-deslocamento-de-dominio-domain-shift-em-modelos.md",
+      "published_at": "2026-12-24"
+    },
+    {
+      "doi": "10.1038/s41467-026-80298-x",
+      "title": "A covalent nucleosome-targeting probe for systematic profiling of acidic patch-binding proteins in living cells",
+      "post_file": "2026-12-24-mapeamento-proteomico-de-alta-resolucao-do-sitio-acido-do-nu.md",
+      "published_at": "2026-12-24"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015033",
+      "title": "Sequence-based predictability of non-canonical RNA interactions is highly motif-specific",
+      "post_file": "2026-12-24-decodificacao-de-interacoes-rna-nao-canonicas-por-meio-de-ap.md",
+      "published_at": "2026-12-24"
+    },
+    {
+      "doi": "10.1186/s12864-026-13691-x",
+      "title": "The genome of Aquarius najas reveals conserved chromosome organization in Gerridae and stable epigenetic and splicing landscapes",
+      "post_file": "2026-12-24-montagem-cromossomica-e-caracterizacao-do-epitranscriptoma-d.md",
+      "published_at": "2026-12-24"
     }
   ]
 }
