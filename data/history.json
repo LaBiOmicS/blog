@@ -183,7 +183,10 @@
     "10.1038/s41467-026-80810-3",
     "10.1038/s41467-026-80298-x",
     "10.1371/journal.pcbi.1015033",
-    "10.1186/s12864-026-13691-x"
+    "10.1186/s12864-026-13691-x",
+    "10.1093/bioinformatics/btag955",
+    "10.1016/j.cell.2026.09.044",
+    "10.1016/j.cell.2026.09.021"
   ],
   "articles": [
     {
@@ -1289,6 +1292,24 @@
       "title": "The genome of Aquarius najas reveals conserved chromosome organization in Gerridae and stable epigenetic and splicing landscapes",
       "post_file": "2026-12-24-montagem-cromossomica-e-caracterizacao-do-epitranscriptoma-d.md",
       "published_at": "2026-12-24"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag955",
+      "title": "CNNreg: a convolutional neural network-based regression framework for bulk RNA-seq deconvolution",
+      "post_file": "2026-12-25-cnnreg-uma-abordagem-baseada-em-redes-neurais-convolucionais.md",
+      "published_at": "2026-12-25"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.09.044",
+      "title": "Multi-omics atlas of chronic exercise",
+      "post_file": "2026-12-25-desvendando-o-atlas-multi-omico-do-exercicio-cronico-redes-d.md",
+      "published_at": "2026-12-25"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.09.021",
+      "title": "SPARCS enables scalable recovery of complex image-based phenotypes for genetic screening",
+      "post_file": "2026-12-25-bioinformatica-em-foco-sparcs-enables-scalable-recovery-of-c.md",
+      "published_at": "2026-12-25"
     }
   ]
 }
