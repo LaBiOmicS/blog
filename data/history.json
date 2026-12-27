@@ -186,7 +186,9 @@
     "10.1186/s12864-026-13691-x",
     "10.1093/bioinformatics/btag955",
     "10.1016/j.cell.2026.09.044",
-    "10.1016/j.cell.2026.09.021"
+    "10.1016/j.cell.2026.09.021",
+    "10.1093/bioinformatics/btag958",
+    "10.1093/bioinformatics/btag960"
   ],
   "articles": [
     {
@@ -1310,6 +1312,18 @@
       "title": "SPARCS enables scalable recovery of complex image-based phenotypes for genetic screening",
       "post_file": "2026-12-25-bioinformatica-em-foco-sparcs-enables-scalable-recovery-of-c.md",
       "published_at": "2026-12-25"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag958",
+      "title": "The Portable Microhaplotype Object and Tools",
+      "post_file": "2026-12-27-bioinformatica-em-foco-the-portable-microhaplotype-object-an.md",
+      "published_at": "2026-12-27"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag960",
+      "title": "Matcha: Multi-Stage Riemannian Flow Matching for Accurate and Physically Valid Molecular Docking",
+      "post_file": "2026-12-27-bioinformatica-em-foco-matcha-multi-stage-riemannian-flow-ma.md",
+      "published_at": "2026-12-27"
     }
   ]
 }
