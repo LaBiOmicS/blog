@@ -188,7 +188,8 @@
     "10.1016/j.cell.2026.09.044",
     "10.1016/j.cell.2026.09.021",
     "10.1093/bioinformatics/btag958",
-    "10.1093/bioinformatics/btag960"
+    "10.1093/bioinformatics/btag960",
+    "10.1093/ismejo/wrag325"
   ],
   "articles": [
     {
@@ -1324,6 +1325,12 @@
       "title": "Matcha: Multi-Stage Riemannian Flow Matching for Accurate and Physically Valid Molecular Docking",
       "post_file": "2026-12-27-bioinformatica-em-foco-matcha-multi-stage-riemannian-flow-ma.md",
       "published_at": "2026-12-27"
+    },
+    {
+      "doi": "10.1093/ismejo/wrag325",
+      "title": "Evolutionary ecology of the species-level phyllosphere microbiomes across indica and japonica rice subspecies",
+      "post_file": "2026-12-28-bioinformatica-em-foco-evolutionary-ecology-of-the-species-l.md",
+      "published_at": "2026-12-28"
     }
   ]
 }
