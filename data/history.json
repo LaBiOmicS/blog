@@ -189,7 +189,10 @@
     "10.1016/j.cell.2026.09.021",
     "10.1093/bioinformatics/btag958",
     "10.1093/bioinformatics/btag960",
-    "10.1093/ismejo/wrag325"
+    "10.1093/ismejo/wrag325",
+    "10.1093/bioinformatics/btag975",
+    "10.1093/bioinformatics/btag977",
+    "10.1093/bioinformatics/btag965"
   ],
   "articles": [
     {
@@ -1331,6 +1334,24 @@
       "title": "Evolutionary ecology of the species-level phyllosphere microbiomes across indica and japonica rice subspecies",
       "post_file": "2026-12-28-bioinformatica-em-foco-evolutionary-ecology-of-the-species-l.md",
       "published_at": "2026-12-28"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag975",
+      "title": "SSRA-MDA: A Multi-View Deep Learning Framework for Microbe-Disease Association Prediction via Structural-Semantic Representation Alignment",
+      "post_file": "2026-12-29-predicao-de-associacoes-microbio-doenca-via-aprendizado-prof.md",
+      "published_at": "2026-12-29"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag977",
+      "title": "Improving Protein Remote Homology Alignment via Data Smoothing of Embedding Similarity Matrices",
+      "post_file": "2026-12-29-aprimoramento-do-alinhamento-de-homologia-remota-de-proteina.md",
+      "published_at": "2026-12-29"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btag965",
+      "title": "CellChatESS: efficient signal streaming for CellChat inference",
+      "post_file": "2026-12-29-cellchatess-aceleracao-computacional-de-redes-de-comunicacao.md",
+      "published_at": "2026-12-29"
     }
   ]
 }
