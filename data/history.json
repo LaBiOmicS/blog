@@ -192,7 +192,10 @@
     "10.1093/ismejo/wrag325",
     "10.1093/bioinformatics/btag975",
     "10.1093/bioinformatics/btag977",
-    "10.1093/bioinformatics/btag965"
+    "10.1093/bioinformatics/btag965",
+    "10.1093/gigascience/giag108",
+    "10.1371/journal.pcbi.1015031",
+    "10.1371/journal.pcbi.1014986"
   ],
   "articles": [
     {
@@ -1352,6 +1355,24 @@
       "title": "CellChatESS: efficient signal streaming for CellChat inference",
       "post_file": "2026-12-29-cellchatess-aceleracao-computacional-de-redes-de-comunicacao.md",
       "published_at": "2026-12-29"
+    },
+    {
+      "doi": "10.1093/gigascience/giag108",
+      "title": "HESTA: a curated and reusable database for the human early organogenesis spatiotemporal transcriptome atlas",
+      "post_file": "2026-12-30-mapeamento-espaciotemporal-de-alta-resolucao-do-desenvolvime.md",
+      "published_at": "2026-12-30"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015031",
+      "title": "Harnessing the power of small big data with machine learning to advance the 3Rs of animal research",
+      "post_file": "2026-12-30-modelagem-preditiva-e-machine-learning-no-avanco-dos-princip.md",
+      "published_at": "2026-12-30"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1014986",
+      "title": "Retinotopic scaffolding of high-level vision",
+      "post_file": "2026-12-30-modelagem-computacional-e-redes-neurais-na-organizacao-topog.md",
+      "published_at": "2026-12-30"
     }
   ]
 }
