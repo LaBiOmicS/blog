@@ -195,7 +195,9 @@
     "10.1093/bioinformatics/btag965",
     "10.1093/gigascience/giag108",
     "10.1371/journal.pcbi.1015031",
-    "10.1371/journal.pcbi.1014986"
+    "10.1371/journal.pcbi.1014986",
+    "10.1016/j.cell.2026.11.039",
+    "10.1371/journal.pcbi.1015026"
   ],
   "articles": [
     {
@@ -1373,6 +1375,18 @@
       "title": "Retinotopic scaffolding of high-level vision",
       "post_file": "2026-12-30-modelagem-computacional-e-redes-neurais-na-organizacao-topog.md",
       "published_at": "2026-12-30"
+    },
+    {
+      "doi": "10.1016/j.cell.2026.11.039",
+      "title": "A multi-tissue genomic resource for amyotrophic lateral sclerosis",
+      "post_file": "2026-12-31-recursos-genomicos-multi-tecidual-e-pipelines-de-rna-seq-em.md",
+      "published_at": "2026-12-31"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015026",
+      "title": "SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment",
+      "post_file": "2026-12-31-bioinformatica-em-foco-spic-spatial-reconstruction-of-scrna.md",
+      "published_at": "2026-12-31"
     }
   ]
 }
