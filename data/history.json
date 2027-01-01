@@ -197,7 +197,11 @@
     "10.1371/journal.pcbi.1015031",
     "10.1371/journal.pcbi.1014986",
     "10.1016/j.cell.2026.11.039",
-    "10.1371/journal.pcbi.1015026"
+    "10.1371/journal.pcbi.1015026",
+    "10.1371/journal.pcbi.1014988",
+    "10.1371/journal.pcbi.1015042",
+    "10.1371/journal.pcbi.1015045",
+    "10.1371/journal.pcbi.1015035"
   ],
   "articles": [
     {
@@ -1387,6 +1391,30 @@
       "title": "SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment",
       "post_file": "2026-12-31-bioinformatica-em-foco-spic-spatial-reconstruction-of-scrna.md",
       "published_at": "2026-12-31"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1014988",
+      "title": "CancerText: A hypergraph enhanced framework for cancer subtyping prediction via semantic representation learning",
+      "post_file": "2027-01-01-cancertext-um-framework-hipergrafico-aumentado-por-aprendiza.md",
+      "published_at": "2027-01-01"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015042",
+      "title": "circIRESMap: Distance-aware contextual modeling for nucleotide-resolution localization of internal ribosome entry sites in circular RNAs",
+      "post_file": "2027-01-01-circiresmap-modelagem-contextual-sensivel-a-distancia-para-a.md",
+      "published_at": "2027-01-01"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015045",
+      "title": "Characterizing response profiles in body-, hand-, and tool-selective visual cortex with brain encoding models",
+      "post_file": "2027-01-01-modelos-de-codificacao-baseados-em-redes-neurais-artificiais.md",
+      "published_at": "2027-01-01"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1015035",
+      "title": "Low-rank homeostatic plasticity promotes stable activity in recurrent neural networks",
+      "post_file": "2027-01-01-plasticidade-homeostatica-de-posto-baixo-promove-atividade-e.md",
+      "published_at": "2027-01-01"
     }
   ]
 }
